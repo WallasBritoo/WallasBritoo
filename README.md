@@ -48,4 +48,14 @@
 
 <div align="center">
 
-  <img width="49%" height="195px" src="https://github-readme-stats.vercel.app/api?username=WallasBritoo&show_icons=true&count_private=true&hide_border=true&title_color=00bfbf&icon_color=00bfbf&text_color=c9
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=WallasBritoo&show_icons=true&hide_border=true&title_color=00bfbf&icon_color=00bfbf&text_color=c9d1d9&bg_color=0d1117" alt="GitHub Stats"/>
+
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=WallasBritoo&layout=compact&hide_border=true&title_color=00bfbf&text_color=c9d1d9&bg_color=0d1117" alt="Most Used Languages"/>
+
+</div>
+
+<div align="center">
+
+  <img width="70%" src="https://github-readme-streak-stats.herokuapp.com/?user=WallasBritoo&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
+
+</div>
